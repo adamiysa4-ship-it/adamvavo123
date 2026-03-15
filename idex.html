@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>عداد بسيط</title>
+<style>
+body{
+font-family: Arial;
+text-align:center;
+margin-top:100px;
+}
+button{
+font-size:20px;
+padding:10px 20px;
+}
+#counter{
+font-size:40px;
+margin:20px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>اضغط على الزر</h1>
+
+<div id="counter">0</div>
+
+<button onclick="startCounter()">ابدأ العداد</button>
+
+<script>
+let count = 0;
+let started = false;
+
+function startCounter(){
+if(!started){
+started = true;
+setInterval(function(){
+count++;
+document.getElementById("counter").innerText = count;
+},1000);
+}
+}
+</script>
+
+</body>
+</html>
